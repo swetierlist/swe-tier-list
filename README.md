@@ -4,6 +4,8 @@ Rankings, pay and company facts for 1,588 tech, AI, trading and finance companie
 
 Snapshot: December 10, 2026. The live ranking at [swetierlist.com](https://swetierlist.com) moves daily as votes come in; this repo is refreshed periodically.
 
+Also on [Hugging Face](https://huggingface.co/datasets/swetierlist/swe-tier-list) and [Kaggle](https://www.kaggle.com/datasets/tallyfern/swe-tier-list).
+
 ## Files
 
 | File | Rows | Format |
